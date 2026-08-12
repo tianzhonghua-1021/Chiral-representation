@@ -1,0 +1,115 @@
+{
+  "protocol": "synthetic_noncentral_virtual_train_real_scaffold_zero_shot",
+  "training": "synthetic axial/planar/helical virtual libraries only",
+  "test": "curated real RDKit scaffold benchmark from Phase56",
+  "summary": [
+    {
+      "mode": "signed",
+      "family": "axial",
+      "test_n": 3,
+      "seeds": 2,
+      "recall_mean": 1.0,
+      "ratio_mean": 70.22613117684828,
+      "mirror_distance_mean": 0.6210733751455942,
+      "conformer_distance_mean": 0.010903806813682118,
+      "rotation_distance_mean": 2.2389104733141116e-07,
+      "distance_delta_max": 0.0
+    },
+    {
+      "mode": "signed",
+      "family": "planar",
+      "test_n": 3,
+      "seeds": 2,
+      "recall_mean": 1.0,
+      "ratio_mean": 63.344619482498636,
+      "mirror_distance_mean": 0.7371301750342051,
+      "conformer_distance_mean": 0.014311760663986206,
+      "rotation_distance_mean": 1.6822832312376099e-07,
+      "distance_delta_max": 0.0
+    },
+    {
+      "mode": "signed",
+      "family": "helical",
+      "test_n": 3,
+      "seeds": 2,
+      "recall_mean": 0.0,
+      "ratio_mean": 0.006374132747428329,
+      "mirror_distance_mean": 0.0003644614868486921,
+      "conformer_distance_mean": 0.1439049237718185,
+      "rotation_distance_mean": 6.240094165832488e-07,
+      "distance_delta_max": 0.0
+    },
+    {
+      "mode": "abs",
+      "family": "axial",
+      "test_n": 3,
+      "seeds": 2,
+      "recall_mean": 0.0,
+      "ratio_mean": 0.0,
+      "mirror_distance_mean": 0.0,
+      "conformer_distance_mean": 0.00218569355395933,
+      "rotation_distance_mean": 1.0686960412916353e-07,
+      "distance_delta_max": 0.0
+    },
+    {
+      "mode": "abs",
+      "family": "planar",
+      "test_n": 3,
+      "seeds": 2,
+      "recall_mean": 0.0,
+      "ratio_mean": 0.0,
+      "mirror_distance_mean": 0.0,
+      "conformer_distance_mean": 0.0028168163650358715,
+      "rotation_distance_mean": 8.730651164986132e-08,
+      "distance_delta_max": 0.0
+    },
+    {
+      "mode": "abs",
+      "family": "helical",
+      "test_n": 3,
+      "seeds": 2,
+      "recall_mean": 0.0,
+      "ratio_mean": 0.0,
+      "mirror_distance_mean": 0.0,
+      "conformer_distance_mean": 0.01174792581393073,
+      "rotation_distance_mean": 1.3279021615630882e-07,
+      "distance_delta_max": 0.0
+    },
+    {
+      "mode": "distance_only",
+      "family": "axial",
+      "test_n": 3,
+      "seeds": 2,
+      "recall_mean": 0.0,
+      "ratio_mean": 0.0,
+      "mirror_distance_mean": 0.0,
+      "conformer_distance_mean": 0.002136144263204187,
+      "rotation_distance_mean": 1.0181335596826102e-07,
+      "distance_delta_max": 0.0
+    },
+    {
+      "mode": "distance_only",
+      "family": "planar",
+      "test_n": 3,
+      "seeds": 2,
+      "recall_mean": 0.0,
+      "ratio_mean": 0.0,
+      "mirror_distance_mean": 0.0,
+      "conformer_distance_mean": 0.002775394299533218,
+      "rotation_distance_mean": 8.26636033697999e-08,
+      "distance_delta_max": 0.0
+    },
+    {
+      "mode": "distance_only",
+      "family": "helical",
+      "test_n": 3,
+      "seeds": 2,
+      "recall_mean": 0.0,
+      "ratio_mean": 0.0,
+      "mirror_distance_mean": 0.0,
+      "conformer_distance_mean": 0.0023462328438957534,
+      "rotation_distance_mean": 1.0433420053838442e-07,
+      "distance_delta_max": 0.0
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+chirality_type,query_name,error
+central,L-lactic acid,<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>
+central,D-lactic acid,<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>
+central,L-alanine,<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>
+central,D-alanine,<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>
+central,(S)-ibuprofen,<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>
+central,(R)-ibuprofen,<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>
+central,(S)-naproxen,<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>
+central,(R)-naproxen,<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>
+central,(S)-thalidomide,<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>
+central,(R)-thalidomide,<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>
+central,L-valine,<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>
+central,D-valine,<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>
+axial,(R)-BINOL,<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>
+axial,(S)-BINOL,<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>
+axial,"1,1'-bi-2-naphthol",<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>
+axial,(R)-BINAP,<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>
+axial,(S)-BINAP,<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>
+axial,gossypol,<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>
+axial,cottonseed gossypol,<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>
+axial,"2,2'-dimethoxy-1,1'-binaphthalene",<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>
+planar,trans-cyclooctene,<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>
+planar,(E)-cyclooctene,<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>
+planar,cyclooctene,<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>
+planar,[2.2]paracyclophane,<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>
+planar,paracyclophane,<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>
+planar,4-carboxy[2.2]paracyclophane,<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>
+planar,4-bromo[2.2]paracyclophane,<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>
+planar,"1,5-cyclooctadiene",<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>
+helical,[6]helicene,<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>
+helical,hexahelicene,<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>
+helical,(P)-[6]helicene,<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>
+helical,(M)-[6]helicene,<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>
+helical,[5]helicene,<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>
+helical,[7]helicene,<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>
+helical,benzo[c]phenanthrene,<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>
+helical,"phenanthro[3,4-c]phenanthrene",<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>

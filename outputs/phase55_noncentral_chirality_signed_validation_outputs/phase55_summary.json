@@ -1,0 +1,111 @@
+{
+  "protocol": "synthetic_axial_planar_helical_signed_channel_validation",
+  "training": "synthetic non-central virtual libraries only",
+  "test": "held-out synthetic axial/planar/helical families",
+  "modes": [
+    "signed",
+    "abs",
+    "distance_only"
+  ],
+  "summary": [
+    {
+      "mode": "signed",
+      "family": "axial",
+      "test_n": 180,
+      "seeds": 2,
+      "recall_mean": 1.0,
+      "recall_std": 0.0,
+      "ratio_mean": 73.11273002624512,
+      "ratio_std": 16.312471389770508,
+      "distance_delta_max": 0.0
+    },
+    {
+      "mode": "signed",
+      "family": "planar",
+      "test_n": 180,
+      "seeds": 2,
+      "recall_mean": 1.0,
+      "recall_std": 0.0,
+      "ratio_mean": 63.06813621520996,
+      "ratio_std": 11.622003555297852,
+      "distance_delta_max": 0.0
+    },
+    {
+      "mode": "signed",
+      "family": "helical",
+      "test_n": 180,
+      "seeds": 2,
+      "recall_mean": 1.0,
+      "recall_std": 0.0,
+      "ratio_mean": 47.59379196166992,
+      "ratio_std": 5.8578033447265625,
+      "distance_delta_max": 0.0
+    },
+    {
+      "mode": "abs",
+      "family": "axial",
+      "test_n": 180,
+      "seeds": 2,
+      "recall_mean": 0.0,
+      "recall_std": 0.0,
+      "ratio_mean": 0.0,
+      "ratio_std": 0.0,
+      "distance_delta_max": 0.0
+    },
+    {
+      "mode": "abs",
+      "family": "planar",
+      "test_n": 180,
+      "seeds": 2,
+      "recall_mean": 0.0,
+      "recall_std": 0.0,
+      "ratio_mean": 0.0,
+      "ratio_std": 0.0,
+      "distance_delta_max": 0.0
+    },
+    {
+      "mode": "abs",
+      "family": "helical",
+      "test_n": 180,
+      "seeds": 2,
+      "recall_mean": 0.0,
+      "recall_std": 0.0,
+      "ratio_mean": 0.0,
+      "ratio_std": 0.0,
+      "distance_delta_max": 0.0
+    },
+    {
+      "mode": "distance_only",
+      "family": "axial",
+      "test_n": 180,
+      "seeds": 2,
+      "recall_mean": 0.0,
+      "recall_std": 0.0,
+      "ratio_mean": 0.0,
+      "ratio_std": 0.0,
+      "distance_delta_max": 0.0
+    },
+    {
+      "mode": "distance_only",
+      "family": "planar",
+      "test_n": 180,
+      "seeds": 2,
+      "recall_mean": 0.0,
+      "recall_std": 0.0,
+      "ratio_mean": 0.0,
+      "ratio_std": 0.0,
+      "distance_delta_max": 0.0
+    },
+    {
+      "mode": "distance_only",
+      "family": "helical",
+      "test_n": 180,
+      "seeds": 2,
+      "recall_mean": 0.0,
+      "recall_std": 0.0,
+      "ratio_mean": 0.0,
+      "ratio_std": 0.0,
+      "distance_delta_max": 0.0
+    }
+  ]
+}

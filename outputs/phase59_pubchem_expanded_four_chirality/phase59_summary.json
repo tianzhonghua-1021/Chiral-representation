@@ -1,0 +1,54 @@
+{
+  "protocol": "phase59_pubchem_official_scaffold_expansion",
+  "source": "PubChem PUG-REST official database",
+  "counts": {
+    "central": 123,
+    "axial": 84,
+    "planar": 104,
+    "helical": 50
+  },
+  "total": 361,
+  "confidence_note": "central rows require assigned RDKit central stereocenters; axial/planar/helical rows are PubChem scaffold candidates and should be filtered/curated before label-level claims.",
+  "outputs": {
+    "csv": "D:\\Postgraduate study\\Chiral\\Notes\\Common representation\\phase59_pubchem_expanded_four_chirality\\phase59_pubchem_expanded_four_chirality.csv",
+    "jsonl": "D:\\Postgraduate study\\Chiral\\Notes\\Common representation\\phase59_pubchem_expanded_four_chirality\\phase59_pubchem_expanded_four_chirality.jsonl"
+  },
+  "failures": [
+    {
+      "chirality_type": "axial",
+      "query_name": "dimethoxy_binaphthyl",
+      "stage": "cids",
+      "error": "HTTP Error 503: PUGREST.ServerBusy"
+    },
+    {
+      "chirality_type": "axial",
+      "query_name": "gossypol_like",
+      "stage": "cids",
+      "error": "HTTP Error 503: PUGREST.ServerBusy"
+    },
+    {
+      "chirality_type": "planar",
+      "query_name": "trans_cyclooctene",
+      "stage": "cids",
+      "error": "HTTP Error 500: PUGREST.ServerError"
+    },
+    {
+      "chirality_type": "helical",
+      "query_name": "six_helicene",
+      "stage": "cids",
+      "error": "HTTP Error 503: PUGREST.ServerBusy"
+    },
+    {
+      "chirality_type": "helical",
+      "query_name": "benzo_c_phenanthrene",
+      "stage": "cids",
+      "error": "HTTP Error 503: PUGREST.ServerBusy"
+    },
+    {
+      "chirality_type": "helical",
+      "query_name": "chrysene_like",
+      "stage": "cids",
+      "error": "HTTP Error 503: PUGREST.ServerBusy"
+    }
+  ]
+}

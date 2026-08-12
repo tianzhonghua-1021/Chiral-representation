@@ -1,0 +1,10 @@
+mode,family,test_n,seeds,recall_mean,recall_std,ratio_mean,ratio_std,distance_delta_max
+signed,axial,180,2,1.0,0.0,73.11273002624512,16.312471389770508,0.0
+signed,planar,180,2,1.0,0.0,63.06813621520996,11.622003555297852,0.0
+signed,helical,180,2,1.0,0.0,47.59379196166992,5.8578033447265625,0.0
+abs,axial,180,2,0.0,0.0,0.0,0.0,0.0
+abs,planar,180,2,0.0,0.0,0.0,0.0,0.0
+abs,helical,180,2,0.0,0.0,0.0,0.0,0.0
+distance_only,axial,180,2,0.0,0.0,0.0,0.0,0.0
+distance_only,planar,180,2,0.0,0.0,0.0,0.0,0.0
+distance_only,helical,180,2,0.0,0.0,0.0,0.0,0.0

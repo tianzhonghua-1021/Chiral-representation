@@ -1,0 +1,158 @@
+{
+  "protocol": "curated_real_scaffold_noncentral_benchmark",
+  "note": "Real RDKit molecular graphs/conformers; mirror partners are coordinate reflections for matched distance control.",
+  "accepted": 9,
+  "skipped": [],
+  "counts": {
+    "axial": 3,
+    "planar": 3,
+    "helical": 3
+  },
+  "max_parent_mirror_distance_delta": 0.0,
+  "rows": [
+    {
+      "id": "phase56_axial_000",
+      "family": "axial",
+      "name": "BINOL",
+      "heavy_atoms": 5,
+      "score_atom_indices": [
+        0,
+        2,
+        6,
+        14,
+        18
+      ],
+      "parent_label": "plus",
+      "mirror_label": "minus",
+      "distance_delta": 0.0
+    },
+    {
+      "id": "phase56_axial_001",
+      "family": "axial",
+      "name": "2,2-dihydroxybiphenyl",
+      "heavy_atoms": 5,
+      "score_atom_indices": [
+        0,
+        2,
+        4,
+        9,
+        13
+      ],
+      "parent_label": "minus",
+      "mirror_label": "plus",
+      "distance_delta": 0.0
+    },
+    {
+      "id": "phase56_axial_002",
+      "family": "axial",
+      "name": "2,2-dimethoxybiphenyl",
+      "heavy_atoms": 5,
+      "score_atom_indices": [
+        0,
+        1,
+        5,
+        10,
+        15
+      ],
+      "parent_label": "plus",
+      "mirror_label": "minus",
+      "distance_delta": 0.0
+    },
+    {
+      "id": "phase56_planar_003",
+      "family": "planar",
+      "name": "trans-cyclooctene",
+      "heavy_atoms": 5,
+      "score_atom_indices": [
+        1,
+        3,
+        5,
+        6,
+        7
+      ],
+      "parent_label": "minus",
+      "mirror_label": "plus",
+      "distance_delta": 0.0
+    },
+    {
+      "id": "phase56_planar_004",
+      "family": "planar",
+      "name": "cyclooctene",
+      "heavy_atoms": 5,
+      "score_atom_indices": [
+        1,
+        3,
+        5,
+        6,
+        7
+      ],
+      "parent_label": "plus",
+      "mirror_label": "minus",
+      "distance_delta": 0.0
+    },
+    {
+      "id": "phase56_planar_005",
+      "family": "planar",
+      "name": "paracyclophane-core",
+      "heavy_atoms": 5,
+      "score_atom_indices": [
+        1,
+        4,
+        7,
+        8,
+        10
+      ],
+      "parent_label": "plus",
+      "mirror_label": "minus",
+      "distance_delta": 0.0
+    },
+    {
+      "id": "phase56_helical_006",
+      "family": "helical",
+      "name": "phenanthrene",
+      "heavy_atoms": 5,
+      "score_atom_indices": [
+        0,
+        1,
+        7,
+        9,
+        11
+      ],
+      "parent_label": "plus",
+      "mirror_label": "minus",
+      "distance_delta": 0.0
+    },
+    {
+      "id": "phase56_helical_007",
+      "family": "helical",
+      "name": "chrysene",
+      "heavy_atoms": 5,
+      "score_atom_indices": [
+        1,
+        2,
+        7,
+        13,
+        15
+      ],
+      "parent_label": "plus",
+      "mirror_label": "minus",
+      "distance_delta": 0.0
+    },
+    {
+      "id": "phase56_helical_008",
+      "family": "helical",
+      "name": "helicene-like",
+      "heavy_atoms": 5,
+      "score_atom_indices": [
+        0,
+        2,
+        6,
+        13,
+        14
+      ],
+      "parent_label": "minus",
+      "mirror_label": "plus",
+      "distance_delta": 0.0
+    }
+  ]
+}

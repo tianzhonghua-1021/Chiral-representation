@@ -1,0 +1,21 @@
+{
+  "protocol": "phase62_expand_pubchem_representation_ready_to_3x",
+  "source": "PubChem PUG-REST official database + RDKit 3D QC",
+  "targets": {
+    "central": 351,
+    "axial": 249,
+    "planar": 285,
+    "helical": 147
+  },
+  "counts": {
+    "central": 351,
+    "axial": 249,
+    "planar": 285,
+    "helical": 147
+  },
+  "total": 1032,
+  "outputs": {
+    "csv": "D:\\Postgraduate study\\Chiral\\Notes\\Common representation\\phase62_pubchem_representation_ready_3x\\phase62_representation_ready_3x.csv"
+  },
+  "failures_n": 0
+}

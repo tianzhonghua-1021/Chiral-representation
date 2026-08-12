@@ -1,0 +1,32 @@
+{
+  "protocol": "phase59_pubchem_fastsubstructure_cid_index",
+  "source": "PubChem PUG-REST official database",
+  "counts": {
+    "central": 4883,
+    "axial": 2221,
+    "planar": 1000,
+    "helical": 1828
+  },
+  "total": 9932,
+  "note": "CID index is the scalable official-source layer. Run property completion later for SMILES/representation-ready rows.",
+  "outputs": {
+    "cid_index_csv": "D:\\Postgraduate study\\Chiral\\Notes\\Common representation\\phase59_pubchem_expanded_four_chirality\\phase59_pubchem_cid_index.csv"
+  },
+  "failures": [
+    {
+      "chirality_type": "planar",
+      "source_query": "trans_cyclooctene",
+      "error": "HTTP Error 503: PUGREST.ServerBusy"
+    },
+    {
+      "chirality_type": "planar",
+      "source_query": "cyclooctene_ring",
+      "error": "HTTP Error 503: PUGREST.ServerBusy"
+    },
+    {
+      "chirality_type": "helical",
+      "source_query": "six_helicene",
+      "error": "HTTP Error 503: PUGREST.ServerBusy"
+    }
+  ]
+}

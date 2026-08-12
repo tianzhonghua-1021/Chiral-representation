@@ -1,0 +1,139 @@
+{
+  "protocol": "virtual_only_global_signed_encoder_real_pubchem_zero_shot",
+  "training": "synthetic virtual point-cloud chirality only; no real molecule training",
+  "test": "D:\\Postgraduate study\\Chiral\\Notes\\Common representation\\phase60_expanded_real_dataset_qc_outputs\\phase60_molecule_qc.csv",
+  "summary": [
+    {
+      "mode": "signed",
+      "chirality_type": "central",
+      "test_n": 117,
+      "seeds": 3,
+      "recall_mean": 0.9743589743589743,
+      "mirror_conformer_ratio_mean": 75.26359440928823,
+      "mirror_distance_mean": 0.4209604350653639,
+      "conformer_distance_mean": 0.03598597018625932,
+      "rotation_distance_mean": 2.1909648479271466e-07
+    },
+    {
+      "mode": "signed",
+      "chirality_type": "axial",
+      "test_n": 83,
+      "seeds": 3,
+      "recall_mean": 0.7991967871485943,
+      "mirror_conformer_ratio_mean": 57.479081786825475,
+      "mirror_distance_mean": 0.3598797719023487,
+      "conformer_distance_mean": 0.05838770130635183,
+      "rotation_distance_mean": 4.0657458940649375e-07
+    },
+    {
+      "mode": "signed",
+      "chirality_type": "planar",
+      "test_n": 95,
+      "seeds": 3,
+      "recall_mean": 0.9789473684210527,
+      "mirror_conformer_ratio_mean": 76.66801967793373,
+      "mirror_distance_mean": 0.4205765379850929,
+      "conformer_distance_mean": 0.04196203096602275,
+      "rotation_distance_mean": 2.2000228642981344e-07
+    },
+    {
+      "mode": "signed",
+      "chirality_type": "helical",
+      "test_n": 49,
+      "seeds": 3,
+      "recall_mean": 0.7074829931972789,
+      "mirror_conformer_ratio_mean": 24.08681312713183,
+      "mirror_distance_mean": 0.2534241523893968,
+      "conformer_distance_mean": 0.058938248650817086,
+      "rotation_distance_mean": 4.6212665587816656e-07
+    },
+    {
+      "mode": "abs",
+      "chirality_type": "central",
+      "test_n": 117,
+      "seeds": 3,
+      "recall_mean": 0.0,
+      "mirror_conformer_ratio_mean": 0.0,
+      "mirror_distance_mean": 0.0,
+      "conformer_distance_mean": 0.00032550009447027215,
+      "rotation_distance_mean": 7.935413626234944e-08
+    },
+    {
+      "mode": "abs",
+      "chirality_type": "axial",
+      "test_n": 83,
+      "seeds": 3,
+      "recall_mean": 0.0,
+      "mirror_conformer_ratio_mean": 0.0,
+      "mirror_distance_mean": 0.0,
+      "conformer_distance_mean": 0.00040491451723192513,
+      "rotation_distance_mean": 8.141190500859729e-08
+    },
+    {
+      "mode": "abs",
+      "chirality_type": "planar",
+      "test_n": 95,
+      "seeds": 3,
+      "recall_mean": 0.0,
+      "mirror_conformer_ratio_mean": 0.0,
+      "mirror_distance_mean": 0.0,
+      "conformer_distance_mean": 0.00034522522714963233,
+      "rotation_distance_mean": 7.772247296438145e-08
+    },
+    {
+      "mode": "abs",
+      "chirality_type": "helical",
+      "test_n": 49,
+      "seeds": 3,
+      "recall_mean": 0.0,
+      "mirror_conformer_ratio_mean": 0.0,
+      "mirror_distance_mean": 0.0,
+      "conformer_distance_mean": 0.00047973660073285845,
+      "rotation_distance_mean": 8.133718647964381e-08
+    },
+    {
+      "mode": "distance_only",
+      "chirality_type": "central",
+      "test_n": 117,
+      "seeds": 3,
+      "recall_mean": 0.0,
+      "mirror_conformer_ratio_mean": 0.0,
+      "mirror_distance_mean": 0.0,
+      "conformer_distance_mean": 0.00024414017575625808,
+      "rotation_distance_mean": 7.725857063565787e-08
+    },
+    {
+      "mode": "distance_only",
+      "chirality_type": "axial",
+      "test_n": 83,
+      "seeds": 3,
+      "recall_mean": 0.0,
+      "mirror_conformer_ratio_mean": 0.0,
+      "mirror_distance_mean": 0.0,
+      "conformer_distance_mean": 0.00028900311789982654,
+      "rotation_distance_mean": 7.771972879100142e-08
+    },
+    {
+      "mode": "distance_only",
+      "chirality_type": "planar",
+      "test_n": 95,
+      "seeds": 3,
+      "recall_mean": 0.0,
+      "mirror_conformer_ratio_mean": 0.0,
+      "mirror_distance_mean": 0.0,
+      "conformer_distance_mean": 0.00024301599955754027,
+      "rotation_distance_mean": 7.607770563853584e-08
+    },
+    {
+      "mode": "distance_only",
+      "chirality_type": "helical",
+      "test_n": 49,
+      "seeds": 3,
+      "recall_mean": 0.0,
+      "mirror_conformer_ratio_mean": 0.0,
+      "mirror_distance_mean": 0.0,
+      "conformer_distance_mean": 0.0003436183318886573,
+      "rotation_distance_mean": 7.823649825343723e-08
+    }
+  ]
+}

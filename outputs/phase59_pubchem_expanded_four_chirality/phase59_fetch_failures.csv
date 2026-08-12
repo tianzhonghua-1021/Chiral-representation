@@ -1,0 +1,7 @@
+chirality_type,query_name,stage,error
+axial,dimethoxy_binaphthyl,cids,HTTP Error 503: PUGREST.ServerBusy
+axial,gossypol_like,cids,HTTP Error 503: PUGREST.ServerBusy
+planar,trans_cyclooctene,cids,HTTP Error 500: PUGREST.ServerError
+helical,six_helicene,cids,HTTP Error 503: PUGREST.ServerBusy
+helical,benzo_c_phenanthrene,cids,HTTP Error 503: PUGREST.ServerBusy
+helical,chrysene_like,cids,HTTP Error 503: PUGREST.ServerBusy

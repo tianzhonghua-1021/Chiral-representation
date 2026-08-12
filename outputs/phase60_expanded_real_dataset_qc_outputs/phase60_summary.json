@@ -1,0 +1,61 @@
+{
+  "protocol": "phase60_expanded_pubchem_smiles_ready_qc_and_representation_sanity",
+  "input": "D:\\Postgraduate study\\Chiral\\Notes\\Common representation\\phase59_pubchem_expanded_four_chirality\\phase59_pubchem_expanded_four_chirality.csv",
+  "tests": [
+    "RDKit parse",
+    "ETKDG 3D embedding",
+    "central stereocenter/stereo bond detection",
+    "distance-only mirror invariance",
+    "signed pseudoscalar mirror sign flip"
+  ],
+  "summary": [
+    {
+      "chirality_type": "central",
+      "n": 123,
+      "parse_ok": 123,
+      "embed_ok": 117,
+      "representation_ready": 117,
+      "with_assigned_central_center": 123,
+      "with_stereo_bond": 3,
+      "signed_flip_ok": 117,
+      "distance_mirror_delta_max": 0.0,
+      "heavy_atoms_mean": 27.772357723577237
+    },
+    {
+      "chirality_type": "axial",
+      "n": 84,
+      "parse_ok": 84,
+      "embed_ok": 83,
+      "representation_ready": 83,
+      "with_assigned_central_center": 10,
+      "with_stereo_bond": 0,
+      "signed_flip_ok": 83,
+      "distance_mirror_delta_max": 0.0,
+      "heavy_atoms_mean": 36.38095238095238
+    },
+    {
+      "chirality_type": "planar",
+      "n": 104,
+      "parse_ok": 104,
+      "embed_ok": 95,
+      "representation_ready": 95,
+      "with_assigned_central_center": 36,
+      "with_stereo_bond": 9,
+      "signed_flip_ok": 95,
+      "distance_mirror_delta_max": 0.0,
+      "heavy_atoms_mean": 29.08653846153846
+    },
+    {
+      "chirality_type": "helical",
+      "n": 50,
+      "parse_ok": 50,
+      "embed_ok": 49,
+      "representation_ready": 49,
+      "with_assigned_central_center": 1,
+      "with_stereo_bond": 0,
+      "signed_flip_ok": 49,
+      "distance_mirror_delta_max": 0.0,
+      "heavy_atoms_mean": 26.44
+    }
+  ]
+}

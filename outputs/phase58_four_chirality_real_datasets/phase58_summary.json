@@ -1,0 +1,198 @@
+{
+  "protocol": "official_pubchem_four_chirality_dataset_construction",
+  "source": "PubChem PUG-REST official database",
+  "counts": {
+    "central": 6,
+    "axial": 4,
+    "planar": 4,
+    "helical": 4
+  },
+  "total": 18,
+  "used_curated_fallback": true,
+  "failures": [
+    {
+      "chirality_type": "central",
+      "query_name": "L-lactic acid",
+      "error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+    },
+    {
+      "chirality_type": "central",
+      "query_name": "D-lactic acid",
+      "error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+    },
+    {
+      "chirality_type": "central",
+      "query_name": "L-alanine",
+      "error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+    },
+    {
+      "chirality_type": "central",
+      "query_name": "D-alanine",
+      "error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+    },
+    {
+      "chirality_type": "central",
+      "query_name": "(S)-ibuprofen",
+      "error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+    },
+    {
+      "chirality_type": "central",
+      "query_name": "(R)-ibuprofen",
+      "error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+    },
+    {
+      "chirality_type": "central",
+      "query_name": "(S)-naproxen",
+      "error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+    },
+    {
+      "chirality_type": "central",
+      "query_name": "(R)-naproxen",
+      "error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+    },
+    {
+      "chirality_type": "central",
+      "query_name": "(S)-thalidomide",
+      "error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+    },
+    {
+      "chirality_type": "central",
+      "query_name": "(R)-thalidomide",
+      "error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+    },
+    {
+      "chirality_type": "central",
+      "query_name": "L-valine",
+      "error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+    },
+    {
+      "chirality_type": "central",
+      "query_name": "D-valine",
+      "error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+    },
+    {
+      "chirality_type": "axial",
+      "query_name": "(R)-BINOL",
+      "error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+    },
+    {
+      "chirality_type": "axial",
+      "query_name": "(S)-BINOL",
+      "error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+    },
+    {
+      "chirality_type": "axial",
+      "query_name": "1,1'-bi-2-naphthol",
+      "error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+    },
+    {
+      "chirality_type": "axial",
+      "query_name": "(R)-BINAP",
+      "error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+    },
+    {
+      "chirality_type": "axial",
+      "query_name": "(S)-BINAP",
+      "error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+    },
+    {
+      "chirality_type": "axial",
+      "query_name": "gossypol",
+      "error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+    },
+    {
+      "chirality_type": "axial",
+      "query_name": "cottonseed gossypol",
+      "error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+    },
+    {
+      "chirality_type": "axial",
+      "query_name": "2,2'-dimethoxy-1,1'-binaphthalene",
+      "error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+    },
+    {
+      "chirality_type": "planar",
+      "query_name": "trans-cyclooctene",
+      "error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+    },
+    {
+      "chirality_type": "planar",
+      "query_name": "(E)-cyclooctene",
+      "error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+    },
+    {
+      "chirality_type": "planar",
+      "query_name": "cyclooctene",
+      "error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+    },
+    {
+      "chirality_type": "planar",
+      "query_name": "[2.2]paracyclophane",
+      "error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+    },
+    {
+      "chirality_type": "planar",
+      "query_name": "paracyclophane",
+      "error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+    },
+    {
+      "chirality_type": "planar",
+      "query_name": "4-carboxy[2.2]paracyclophane",
+      "error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+    },
+    {
+      "chirality_type": "planar",
+      "query_name": "4-bromo[2.2]paracyclophane",
+      "error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+    },
+    {
+      "chirality_type": "planar",
+      "query_name": "1,5-cyclooctadiene",
+      "error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+    },
+    {
+      "chirality_type": "helical",
+      "query_name": "[6]helicene",
+      "error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+    },
+    {
+      "chirality_type": "helical",
+      "query_name": "hexahelicene",
+      "error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+    },
+    {
+      "chirality_type": "helical",
+      "query_name": "(P)-[6]helicene",
+      "error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+    },
+    {
+      "chirality_type": "helical",
+      "query_name": "(M)-[6]helicene",
+      "error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+    },
+    {
+      "chirality_type": "helical",
+      "query_name": "[5]helicene",
+      "error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+    },
+    {
+      "chirality_type": "helical",
+      "query_name": "[7]helicene",
+      "error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+    },
+    {
+      "chirality_type": "helical",
+      "query_name": "benzo[c]phenanthrene",
+      "error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+    },
+    {
+      "chirality_type": "helical",
+      "query_name": "phenanthro[3,4-c]phenanthrene",
+      "error": "<urlopen error [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。>"
+    }
+  ],
+  "outputs": {
+    "csv": "D:\\Postgraduate study\\Chiral\\Notes\\Common representation\\phase58_four_chirality_real_datasets\\phase58_four_chirality_dataset.csv",
+    "jsonl": "D:\\Postgraduate study\\Chiral\\Notes\\Common representation\\phase58_four_chirality_real_datasets\\phase58_four_chirality_dataset.jsonl"
+  }
+}
