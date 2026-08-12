@@ -1,0 +1,217 @@
+{
+  "protocol": "virtual_train_vs_real_train_baselines_with_official_gcpnet_core",
+  "official_sources": {
+    "SchNet": "https://github.com/atomistic-machine-learning/schnetpack",
+    "EGNN": "https://github.com/vgsatorras/egnn",
+    "GCPNet": "https://github.com/BioinfoMachineLearning/GCPNet",
+    "GCPNet_source": "https://github.com/BioinfoMachineLearning/GCPNet/blob/main/src/models/components/gcpnet.py"
+  },
+  "split_counts": {
+    "train": {
+      "central": 259,
+      "axial": 173,
+      "planar": 213,
+      "helical": 98
+    },
+    "test": {
+      "central": 92,
+      "axial": 76,
+      "planar": 72,
+      "helical": 49
+    }
+  },
+  "summary": [
+    {
+      "method": "VIRCHAL-global",
+      "training_protocol": "virtual_train_real_test",
+      "chirality_type": "central",
+      "test_n": 92,
+      "seeds": 3,
+      "recall_mean": 0.9710144927536232,
+      "mirror_conformer_ratio_mean": 74.32730760651724,
+      "mirror_distance_mean": 0.43416172552151955,
+      "conformer_distance_mean": 0.04351302204262195,
+      "rotation_distance_mean": 2.0760250944416314e-07
+    },
+    {
+      "method": "VIRCHAL-global",
+      "training_protocol": "virtual_train_real_test",
+      "chirality_type": "axial",
+      "test_n": 76,
+      "seeds": 3,
+      "recall_mean": 0.7982456140350878,
+      "mirror_conformer_ratio_mean": 46.790832239797304,
+      "mirror_distance_mean": 0.2866728044089645,
+      "conformer_distance_mean": 0.05005663979018368,
+      "rotation_distance_mean": 4.11857516823987e-07
+    },
+    {
+      "method": "VIRCHAL-global",
+      "training_protocol": "virtual_train_real_test",
+      "chirality_type": "planar",
+      "test_n": 72,
+      "seeds": 3,
+      "recall_mean": 0.9212962962962963,
+      "mirror_conformer_ratio_mean": 68.59169287632886,
+      "mirror_distance_mean": 0.47796616135854963,
+      "conformer_distance_mean": 0.08160376336928932,
+      "rotation_distance_mean": 2.182364987818525e-07
+    },
+    {
+      "method": "VIRCHAL-global",
+      "training_protocol": "virtual_train_real_test",
+      "chirality_type": "helical",
+      "test_n": 49,
+      "seeds": 3,
+      "recall_mean": 0.5714285714285714,
+      "mirror_conformer_ratio_mean": 19.18711277873116,
+      "mirror_distance_mean": 0.17120246123689647,
+      "conformer_distance_mean": 0.0419116553448166,
+      "rotation_distance_mean": 3.8143904441361496e-07
+    },
+    {
+      "method": "SchNet",
+      "training_protocol": "real_train_real_test",
+      "chirality_type": "central",
+      "test_n": 92,
+      "seeds": 3,
+      "recall_mean": 0.0,
+      "mirror_conformer_ratio_mean": 0.0,
+      "mirror_distance_mean": 0.0,
+      "conformer_distance_mean": 5.585360265510077e-05,
+      "rotation_distance_mean": 7.369954777859256e-08
+    },
+    {
+      "method": "SchNet",
+      "training_protocol": "real_train_real_test",
+      "chirality_type": "axial",
+      "test_n": 76,
+      "seeds": 3,
+      "recall_mean": 0.0,
+      "mirror_conformer_ratio_mean": 0.0,
+      "mirror_distance_mean": 0.0,
+      "conformer_distance_mean": 2.4195131515083184e-05,
+      "rotation_distance_mean": 6.95371058161654e-08
+    },
+    {
+      "method": "SchNet",
+      "training_protocol": "real_train_real_test",
+      "chirality_type": "planar",
+      "test_n": 72,
+      "seeds": 3,
+      "recall_mean": 0.0,
+      "mirror_conformer_ratio_mean": 0.0,
+      "mirror_distance_mean": 0.0,
+      "conformer_distance_mean": 3.806730057931418e-05,
+      "rotation_distance_mean": 7.151019389808169e-08
+    },
+    {
+      "method": "SchNet",
+      "training_protocol": "real_train_real_test",
+      "chirality_type": "helical",
+      "test_n": 49,
+      "seeds": 3,
+      "recall_mean": 0.0,
+      "mirror_conformer_ratio_mean": 0.0,
+      "mirror_distance_mean": 0.0,
+      "conformer_distance_mean": 2.1605143529643324e-05,
+      "rotation_distance_mean": 7.116517878392985e-08
+    },
+    {
+      "method": "EGNN",
+      "training_protocol": "real_train_real_test",
+      "chirality_type": "central",
+      "test_n": 92,
+      "seeds": 3,
+      "recall_mean": 0.0,
+      "mirror_conformer_ratio_mean": 0.0,
+      "mirror_distance_mean": 0.0,
+      "conformer_distance_mean": 6.851844291732972e-05,
+      "rotation_distance_mean": 9.026983763381287e-08
+    },
+    {
+      "method": "EGNN",
+      "training_protocol": "real_train_real_test",
+      "chirality_type": "axial",
+      "test_n": 76,
+      "seeds": 3,
+      "recall_mean": 0.0,
+      "mirror_conformer_ratio_mean": 0.0,
+      "mirror_distance_mean": 0.0,
+      "conformer_distance_mean": 4.403535842811834e-05,
+      "rotation_distance_mean": 9.109087173442276e-08
+    },
+    {
+      "method": "EGNN",
+      "training_protocol": "real_train_real_test",
+      "chirality_type": "planar",
+      "test_n": 72,
+      "seeds": 3,
+      "recall_mean": 0.0,
+      "mirror_conformer_ratio_mean": 0.0,
+      "mirror_distance_mean": 0.0,
+      "conformer_distance_mean": 4.527174459246487e-05,
+      "rotation_distance_mean": 8.972626452529864e-08
+    },
+    {
+      "method": "EGNN",
+      "training_protocol": "real_train_real_test",
+      "chirality_type": "helical",
+      "test_n": 49,
+      "seeds": 3,
+      "recall_mean": 0.0,
+      "mirror_conformer_ratio_mean": 0.0,
+      "mirror_distance_mean": 0.0,
+      "conformer_distance_mean": 4.704639531508069e-05,
+      "rotation_distance_mean": 9.200214052123178e-08
+    },
+    {
+      "method": "GCPNet-official-core",
+      "training_protocol": "real_train_real_test",
+      "chirality_type": "central",
+      "test_n": 92,
+      "seeds": 3,
+      "recall_mean": 0.0,
+      "mirror_conformer_ratio_mean": 0.0005451334157853041,
+      "mirror_distance_mean": 1.1941919926358131e-08,
+      "conformer_distance_mean": 3.24584512943635e-05,
+      "rotation_distance_mean": 1.190196492601927e-07
+    },
+    {
+      "method": "GCPNet-official-core",
+      "training_protocol": "real_train_real_test",
+      "chirality_type": "axial",
+      "test_n": 76,
+      "seeds": 3,
+      "recall_mean": 0.0,
+      "mirror_conformer_ratio_mean": 0.0007292309900462951,
+      "mirror_distance_mean": 1.6584484592647486e-08,
+      "conformer_distance_mean": 2.837081430634339e-05,
+      "rotation_distance_mean": 1.2252939008056616e-07
+    },
+    {
+      "method": "GCPNet-official-core",
+      "training_protocol": "real_train_real_test",
+      "chirality_type": "planar",
+      "test_n": 72,
+      "seeds": 3,
+      "recall_mean": 0.0,
+      "mirror_conformer_ratio_mean": 0.000849427068430076,
+      "mirror_distance_mean": 1.659955152756833e-08,
+      "conformer_distance_mean": 2.5586133556611525e-05,
+      "rotation_distance_mean": 1.225598790932236e-07
+    },
+    {
+      "method": "GCPNet-official-core",
+      "training_protocol": "real_train_real_test",
+      "chirality_type": "helical",
+      "test_n": 49,
+      "seeds": 3,
+      "recall_mean": 0.0,
+      "mirror_conformer_ratio_mean": 0.0003295322531956794,
+      "mirror_distance_mean": 6.236458581602752e-09,
+      "conformer_distance_mean": 2.997957159825747e-05,
+      "rotation_distance_mean": 1.1992937905656741e-07
+    }
+  ]
+}
